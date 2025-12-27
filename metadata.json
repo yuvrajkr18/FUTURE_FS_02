@@ -1,0 +1,5 @@
+{
+  "name": "NovaStore - Modern E-Commerce Storefront",
+  "description": "A high-performance, responsive mini e-commerce application featuring product catalog, search, filtering, detailed product views, persistent shopping cart, and a simulated checkout flow.",
+  "requestFramePermissions": []
+}
